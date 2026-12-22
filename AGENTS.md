@@ -7,7 +7,7 @@ repo. Read this file first, alongside `docs/ARCHITECTURE.md`.
 
 - Install deps: `pnpm install` (Node >= 20, pnpm 10; Jules VM has Node preinstalled — see `scripts/setup-jules.sh`)
 - Env: `cp .env.example .env` (`DATABASE_URI`, `PAYLOAD_SECRET`, `NEXT_PUBLIC_SERVER_URL`); needs Postgres at `DATABASE_URI`
-- Dev server: `pnpm dev` (http://localhost:3000/admin)
+- Dev server: `pnpm dev` (http://localhost:3000/admin/admin)
 - Types: `pnpm generate:types` — run after any collection schema change
 - Lint: `pnpm lint` — must pass
 - Build: `pnpm build` — must pass

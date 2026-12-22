@@ -7,7 +7,7 @@ Day-to-day workflow. Policy in `CONTRIBUTING.md`; ops in `RUNBOOK.md`.
 ```bash
 pnpm install
 cp .env.example .env   # set DATABASE_URI, PAYLOAD_SECRET, NEXT_PUBLIC_SERVER_URL
-pnpm dev               # http://localhost:3000/admin
+pnpm dev               # http://localhost:3000/admin/admin
 ```
 
 Requires Postgres reachable at `DATABASE_URI`. After any collection

@@ -1,7 +1,8 @@
 # Portfolio Admin (Payload CMS)
 
 Multi-tenant Payload backend for the portfolio sites. Serves the admin UI at
-`/admin/` and the content API at `/admin/api/` (consumed by `portfolio-front`).
+`/admin/admin` (`/admin` and `/admin/` 302 there) and the content API at
+`/admin/api/` (consumed by `portfolio-front`).
 
 ## Tenant gotcha
 
@@ -14,7 +15,7 @@ the form plugins (`form`, `form-submission`) or they stop working.
 
 ```sh
 pnpm install
-pnpm dev            # http://localhost:3000/admin
+pnpm dev            # http://localhost:3000/admin/admin
 pnpm generate:types # regenerate src/payload-types.ts after schema changes
 ```
 
@@ -25,3 +26,8 @@ See [DEPLOY.md](./DEPLOY.md):
 ```sh
 sh scripts/deploy-standalone.sh PersonalVPS
 ```
+
+## VPS / operations
+
+The shared VPS (PM2, nginx, TLS, deploy pipelines, data and recovery) is
+documented in [docs/VPS.md](./docs/VPS.md).

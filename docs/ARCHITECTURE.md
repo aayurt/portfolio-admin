@@ -1,7 +1,8 @@
 # Architecture — portfolio-admin
 
-Multi-tenant Payload CMS backend. Serves the admin UI at `/admin/` and the
-content API at `/admin/api/` (consumed by `portfolio-front`).
+Multi-tenant Payload CMS backend. Serves the admin UI at `/admin/admin`
+(`/admin` and `/admin/` redirect there) and the content API at `/admin/api/`
+(consumed by `portfolio-front`).
 
 Binding decisions live in `docs/adr/`; this document states the standing
 rules any change must respect.
